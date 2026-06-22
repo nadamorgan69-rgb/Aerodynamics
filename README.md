@@ -42,9 +42,13 @@ The document identifies several key outputs:
 - `documentation/FSUK25 Rear Wing DSD.pdf`
   Rear wing design-support document covering research, aerodynamic setup, and simulation workflow.
 
+- `Front wing design/Design Review Front wing.pptx`
+  Front wing design review presentation added under the racing team repository.
+
 ## Documentation
 
 - [FSUK25 Rear Wing DSD](documentation/FSUK25%20Rear%20Wing%20DSD.pdf)
+- [Front Wing Design Review](Front%20wing%20design/Design%20Review%20Front%20wing.pptx)
 
 ## Notes
 
